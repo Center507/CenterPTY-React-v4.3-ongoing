@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /profile
+Disallow: /checkout
+Sitemap: https://centerpty.com/sitemap.xml
