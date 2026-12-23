@@ -5,12 +5,13 @@ import {
   onSingleErrorResponse,
 } from "../../../api-error-response/ErrorResponses";
 import MainApi from "../../../MainApi";
+import { getApiContent } from "../../../getApiContent";
 const getGeoCode = async (location) => {
   if (location) {
     const { data } = await MainApi.get(
       `${geocode_api}?lat=${location.lat}&lng=${location.lng}`
     );
-    return data;
+    return getApiContent(data);
   }
 };
 
